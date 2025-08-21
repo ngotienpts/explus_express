@@ -1,0 +1,44 @@
+#back-top {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    width: 60px;
+    height: 60px;
+    background: #a61b28;
+    border-radius: 999px;
+    border: 1px solid #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.6s;
+    -webkit-transition: all 0.6s;
+    -moz-transition: all 0.6s;
+    -ms-transition: all 0.6s;
+    -o-transition: all 0.6s;
+    user-select: none;
+    z-index: 1000;
+
+    img {
+        width: 20px;
+        height: auto;
+    }
+}
+
+
+ @keyframes shake {
+    0%, 100% {
+      transform: translate(-50%, -50%) rotate(32deg);
+    }
+    25% {
+      transform: translate(-50%, -50%) rotate(-15deg);
+    }
+    50% {
+      transform: translate(-50%, -50%) rotate(15deg);
+    }
+    75% {
+      transform: translate(-50%, -50%) rotate(-32deg);
+    }
+  }
